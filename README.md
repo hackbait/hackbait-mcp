@@ -1,6 +1,6 @@
 # Hackbait MCP server
 
-Connect your AI tool to [Hackbait](https://hackbait.com/developers?utm_source=github&utm_medium=repo&utm_campaign=mcp_listing) and run outside-only website checks from chat. Each check returns a grade, the issues found in plain words, and the fix steps a developer applies. Hackbait shows how to fix each issue; you or your developer make the change. It works with any AI tool that supports MCP (Model Context Protocol), and one call costs less than having your AI run the check itself.
+Hackbait is an MCP server to check website security from the outside. Connect your AI tool to [Hackbait](https://hackbait.com/developers?utm_source=github&utm_medium=repo&utm_campaign=mcp_listing) and run outside-only website checks from chat in Claude, Cursor, or any AI tool that supports MCP. Each check returns a grade, the issues found in plain words, and the fix steps a developer applies. Hackbait shows how to fix each issue; you or your developer make the change. One call costs less than having your AI run the check itself.
 
 This repository holds connection details only. The server is hosted by Hackbait; there is nothing to install or run locally.
 
